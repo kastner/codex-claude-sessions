@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+
+# Local scratch/debug script with hard-coded investigation terms.
+inspect-codex-import-test.ts

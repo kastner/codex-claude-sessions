@@ -1,0 +1,11 @@
+{
+  "name": "codex-claude-sessions",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "import-one": "bun ./import-one-claude-session.ts",
+    "import-all": "bun ./import-codex-claude-sessions.ts",
+    "detect": "bun ./detect-codex-imports.ts"
+  }
+}
